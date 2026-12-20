@@ -1,0 +1,612 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family:roboto ;
+}
+
+.container{
+    height: 100vh;
+    /* border: 2px solid red ; */
+
+}
+.top{
+      border-top: 2px solid grey;
+    height: 7%; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(10,14,39);
+    /* position: fixed; */
+    /* z-index: 10; */
+
+}
+.left{
+    /* border: 2px solid blue; */
+    width: 30%;
+    display: flex;
+    height: 100%;
+
+}
+.logo{
+    /* border: 2px solid navy ; */
+    width: 12%;
+    height: 90%;
+    align-items: end;
+    justify-content: center;
+    border-radius: 13px;
+    margin-left: 30px;
+    text-align: center;
+    margin-top: 3px;
+    
+    
+
+}
+svg{
+    height: 70%;
+    width: 70%;
+     align-items: end;
+    justify-content: center;
+    padding-top: 5px;
+    align-items: baseline;
+    color: white;
+
+   
+    
+}
+#search{
+    height: 70%;
+    width: 70%;
+    
+}
+.graphpage{
+    /* border: 2px solid green ; */
+    width: 30%;
+    height: 100%;
+    font-size: larger;
+    justify-content: center;
+    font-weight: 900;
+    /* align-items: center; */
+    /* justify-content: center; */ 
+   /* padding-top: 13px; */
+   text-align: center;
+   line-height: 2.6;
+   color: white;
+    
+   
+}
+.middle{
+  
+    display: flex;
+    width: 60%;
+    height: 100%;
+    
+    
+}
+.box{
+    /* border: 2px solid; */
+    width: 14%;
+    padding: 18px;
+    font-weight: 550;
+    color: white;
+    font-size: 16px;
+    /* padding-left: 10px; */
+    text-align: center;
+       
+}
+
+.right{
+    /* border: 2px solid ; */
+   
+    width: 10%;
+    height: 100%;
+    margin-top: 13px;
+    
+}
+
+.bottomleft{
+    /* border: 2px solid blue; */
+    width: 30%;
+    height: 60vh;
+    /* margin-left: 150px;
+    margin-top: 150px; */
+    position: relative;
+    top: 160px;
+    left: 160px;
+
+}
+.data{
+    /* border: 2px solid ; */
+    height: 33%;
+    font-size: 64px;
+    font-weight: 800;
+    color: white;
+   
+
+}
+.transform{
+    /* border: 2px solid ; */
+     height: 18%;
+     font-size: 18px;
+     margin-top: 20px;
+     color: grey;
+     font-weight: 450;
+
+}
+.started{
+    border: 1px solid white;
+     height: 8%;
+     width: 35%;
+    margin-top: 20px;
+    border-radius: 18px;
+    text-align: center;
+    justify-content: center;
+    color: white;
+    padding: 8px;
+    font-size: 16px;
+    background-color: rgb(222, 115, 44);
+
+}
+
+
+
+
+.bottom{
+    background-image:url(./Blue\ Illustration\ Desktop\ Wallpaper.png);
+    /* background-position: center; */
+    background-repeat: no-repeat;
+    background-size: cover;
+    height:93% ;
+
+   
+    
+} 
+
+
+
+.section2{
+    /* border: 2px solid red; */
+    height: 100vh;
+}
+
+.top2{
+   border-top: 2px solid grey;
+    height: 10%;
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    padding-top: 18px;
+    background-color:rgb(10,14,39);
+    color: rgba(255, 255, 255, 0.8);
+  
+
+}
+
+
+.bottom2{
+    border-bottom: 1px solid grey;
+    height: 90%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 300px);
+    row-gap: 40px;
+    /* margin-bottom: 20px; */
+    padding-top: 40px;
+    padding-left: 43px;
+    background-color:rgb(10,14,39);
+
+    
+}
+.bottom2 > .box{
+    border: 2px solid white;
+    width: 300px;
+    border-radius: 25px;
+   
+}
+
+.box1top{
+    height: 33%;
+    /* border: 2px solid yellow; */
+
+}
+.box1middle{
+    height: 33%;
+     /* border: 2px solid yellow; */
+     
+
+}
+.box1bottom{
+    height: 33%;
+     /* border: 2px solid yellow; */
+     font-size: 12px;
+
+}
+
+
+.box1top{
+    height: 33%;
+    /* border: 2px solid yellow; */
+     
+
+}
+.box1logo{
+    /* border: 2px solid green; */
+    width: 20%;
+    height: 98%;
+    float: left;
+    
+
+}
+.box1logoname{
+    /* border: 2px solid green; */
+    width: 60%;
+    height: 98%;
+    float: right;
+    /* color: black; */
+    text-align: left;
+    padding-top: 35px;
+    margin-right: 50px;
+    
+
+}
+
+.box1middle{
+    height: 33%;
+     /* border: 2px solid yellow; */
+     /* color: black; */
+     text-align: left;
+     font-size: 40px;
+
+}
+.box1bottom{
+    height: 33%;
+     /* border: 2px solid yellow; */
+      /* color: black; */
+      text-align: left;
+
+}
+
+
+
+.box2top{
+    height: 33%;
+    /* border: 2px solid yellow; */
+
+}
+.box2logo{
+    /* border: 2px solid green; */
+    width: 20%;
+    height: 98%;
+    float: left;
+
+}
+.box2logoname{
+    /* border: 2px solid green; */
+    width: 60%;
+    height: 98%;
+    float: right;
+    /* color: black; */
+    text-align: left;
+     padding-top: 35px;
+     margin-right: 50px;
+
+}
+.box2middle{
+    height: 33%;
+     /* border: 2px solid yellow; */
+      /* color: black; */
+      text-align: left;
+       font-size: 40px;
+
+}
+.box2bottom{
+    height: 33%;
+     /* border: 2px solid yellow; */
+      /* color: black; */
+      text-align: left;
+      font-size: 12px;
+
+}
+
+
+.box3top{
+    height: 33%;
+    /* border: 2px solid yellow; */
+
+}
+.box3logo{
+    /* border: 2px solid green; */
+    width: 20%;
+    height: 98%;
+    float: left;
+
+}
+.box3logoname{
+    /* border: 2px solid green; */
+    width: 60%;
+    height: 98%;
+    float: right;
+    /* color: black; */
+    text-align: left;
+     padding-top: 35px;
+     margin-right: 50px;
+
+}
+.box3middle{
+    height: 33%;
+     /* border: 2px solid yellow; */
+      /* color: black; */
+      text-align: left;
+       font-size: 40px;
+
+}
+.box3bottom{
+    height: 33%;
+     /* border: 2px solid yellow; */
+      /* color: black; */
+      text-align: left;
+      font-size: 12px;
+
+}
+
+
+.box4top{
+    height: 33%;
+    /* border: 2px solid yellow; */
+
+}
+.box4logo{
+    /* border: 2px solid green; */
+    width: 20%;
+    height: 98%;
+    float: left;
+
+}
+.box4logoname{
+    /* border: 2px solid green; */
+    width: 60%;
+    height: 98%;
+    float: right;
+    /* color: black; */
+    text-align: left;
+     padding-top: 35px;
+     margin-right: 50px;
+
+}
+.box4middle{
+    height: 33%;
+     /* border: 2px solid yellow; */
+      /* color: black; */
+      text-align: left;
+       font-size: 40px;
+
+}
+.box4bottom{
+    height: 33%;
+     /* border: 2px solid yellow; */
+      /* color: black; */
+      text-align: left;
+      font-size: 12px;
+
+}
+
+
+.box5top{
+    height: 33%;
+    /* border: 2px solid yellow; */
+
+}
+.box5logo{
+    /* border: 2px solid green; */
+    width: 20%;
+    height: 98%;
+    float: left;
+
+}
+.box5logoname{
+    /* border: 2px solid green; */
+    width: 60%;
+    height: 98%;
+    float: right;
+    color: white;
+    text-align: left;
+     padding-top: 35px;
+     margin-right: 50px;
+
+}
+.box5middle{
+    height: 33%;
+     /* border: 2px solid yellow; */
+      /* color: black; */
+      text-align: left;
+       font-size: 40px;
+
+}
+.box5bottom{
+    height: 33%;
+     /* border: 2px solid yellow; */
+      /* color: black; */
+      text-align: left;
+      font-size: 12px;
+
+}
+
+
+.box6top{
+    height: 33%;
+    /* border: 2px solid yellow; */
+
+}
+.box6logo{
+    /* border: 2px solid green; */
+    width: 20%;
+    height: 98%;
+    float: left;
+
+}
+.box6logoname{
+    /* border: 2px solid green; */
+    width: 60%;
+    height: 98%;
+    float: right;
+    /* color: black; */
+    text-align: left;
+     padding-top: 35px;
+     margin-right: 50px;
+
+}
+.box6middle{
+    height: 33%;
+     /* border: 2px solid yellow; */
+      /* color: black; */
+      text-align: left;
+       font-size: 40px;
+
+}
+.box6bottom{
+    height: 33%;
+     /* border: 2px solid yellow; */
+      /* color: black; */
+      text-align: left;
+      font-size: 12px;
+
+}
+
+.bottom2 > .box > .two > .one > svg {
+    height: 40px;
+}
+
+.bottom2 > .box > .two > .one{
+    display: flex;
+    /* justify-content: center;
+    align-items: center; */
+    padding-top: 15px;
+}
+
+
+.box:hover{
+    border: 1px solid aqua;
+}
+
+
+
+
+.section3{
+    /* border: 2px solid red ; */
+    height: 150vh;
+    background-color: rgb(10,14,39);
+}
+.sec3top{
+    /* border: 2px solid white; */
+    height: 8%;
+    color: white;
+   text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    padding-top: 20px;
+
+}
+
+.section3 > .sec3mid{
+    /* border: 2px solid blue; */
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(1, 80px);
+    gap: 20px;
+    padding: 20px 80px 20px 80px;
+   
+}
+
+
+
+.boxsec3mid{
+    /* border: 0.5px solid grey; */
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px;
+}
+.section3 > .sec3mid > .boxsec3mid > h5{
+    color: aqua;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.section3 > .sec3mid > .boxsec3mid > p{
+    color: white;
+    font-size: 12px;
+}
+
+
+
+.bottom3secbottom{
+    /* border: 2px solid white; */
+    height: 80%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 420px);
+    row-gap: 40px;
+    padding-left: 78px;
+    padding-top: 20px ;
+   
+}
+
+.bottom3secbottom > .box{
+    border: 0.5px solid grey;
+    width: 615px;
+    border-radius: 25px;
+    background-color: rgb(26, 30, 53);
+    
+}
+
+.bottom3secbottom > .box > #picture{
+    height: 380px;
+    width: 590px;
+    background-size: cover;
+   
+   
+    
+}
+
+.box:hover{
+    border: 1px solid aqua;
+}
+
+
+
+
+
+
+
+.section4{
+    border: 2px solid greenyellow;
+    height: 100vh;
+}
+
+.section4 > .top{
+    border: 2px solid red;
+    height: 15%;
+    background-color: #1e263b;
+       
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    padding-top: 18px;
+   
+    color: white;
+
+}
+
+.section4 > .middle{
+    border: 2px solid blue ;
+    background-color: #1e263b;
+    height: 85%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    /* grid-template-rows: ; */
+
+}
+
